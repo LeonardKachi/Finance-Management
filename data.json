@@ -1,23 +1,23 @@
 {
- "updated": "2026-12-01T07:45:18Z",
+ "updated": "2026-12-01T10:06:09Z",
  "stocks": [
   {
    "symbol": "SOI.PA",
    "name": "Soitec",
    "market": "France",
-   "ytd": 311.9,
-   "m1": -20.57,
-   "y1": 263.75,
-   "asOf": "2026-11-27"
+   "ytd": 339.63,
+   "m1": -15.22,
+   "y1": 288.23,
+   "asOf": "2026-12-01"
   },
   {
    "symbol": "ATS.VI",
    "name": "AT&S",
    "market": "Austria",
-   "ytd": 226.09,
-   "m1": -21.87,
-   "y1": 229.15,
-   "asOf": "2026-11-27"
+   "ytd": 242.24,
+   "m1": -18.01,
+   "y1": 245.45,
+   "asOf": "2026-12-01"
   },
   {
    "symbol": "MU",
@@ -29,6 +29,15 @@
    "asOf": "2026-11-30"
   },
   {
+   "symbol": "SPM.MI",
+   "name": "Saipem",
+   "market": "Italy",
+   "ytd": 108.52,
+   "m1": 8.73,
+   "y1": 112.73,
+   "asOf": "2026-12-01"
+  },
+  {
    "symbol": "AMD",
    "name": "AMD",
    "market": "US",
@@ -38,58 +47,49 @@
    "asOf": "2026-11-30"
   },
   {
-   "symbol": "SPM.MI",
-   "name": "Saipem",
-   "market": "Italy",
-   "ytd": 98.51,
-   "m1": 3.5,
-   "y1": 102.52,
-   "asOf": "2026-11-27"
-  },
-  {
    "symbol": "AIXA.DE",
    "name": "Aixtron",
    "market": "Germany",
-   "ytd": 55.84,
-   "m1": -16.85,
-   "y1": 56.88,
-   "asOf": "2026-11-27"
+   "ytd": 62.28,
+   "m1": -13.42,
+   "y1": 63.36,
+   "asOf": "2026-12-01"
   },
   {
    "symbol": "TPRO.MI",
    "name": "Technoprobe",
    "market": "Italy",
-   "ytd": 50.57,
-   "m1": -24.15,
-   "y1": 42.18,
-   "asOf": "2026-11-27"
+   "ytd": 56.07,
+   "m1": -21.39,
+   "y1": 47.37,
+   "asOf": "2026-12-01"
   },
   {
    "symbol": "DB1.DE",
    "name": "Deutsche Boerse",
    "market": "Germany",
-   "ytd": 45.45,
-   "m1": -0.22,
-   "y1": 45.52,
-   "asOf": "2026-11-27"
+   "ytd": 46.45,
+   "m1": 0.47,
+   "y1": 46.52,
+   "asOf": "2026-12-01"
   },
   {
    "symbol": "BAYN.DE",
    "name": "Bayer",
    "market": "Germany",
-   "ytd": 43.24,
-   "m1": 4.51,
-   "y1": 73.98,
-   "asOf": "2026-11-27"
+   "ytd": 46.11,
+   "m1": 6.6,
+   "y1": 77.47,
+   "asOf": "2026-12-01"
   },
   {
    "symbol": "MT.AS",
    "name": "ArcelorMittal",
    "market": "Netherlands",
-   "ytd": 40.73,
-   "m1": 1.86,
-   "y1": 46.94,
-   "asOf": "2026-11-27"
+   "ytd": 43.42,
+   "m1": 3.81,
+   "y1": 49.74,
+   "asOf": "2026-12-01"
   }
  ],
  "funds": [
@@ -151,10 +151,10 @@
    "symbol": "EUNH.DE",
    "name": "iShares Core Euro Government Bond UCITS ETF",
    "market": "Germany",
-   "ytd": -1.34,
-   "m1": 1.03,
-   "y1": -1.47,
-   "asOf": "2026-11-27"
+   "ytd": -1.36,
+   "m1": 1.02,
+   "y1": -1.49,
+   "asOf": "2026-12-01"
   },
   {
    "symbol": "EMB",
@@ -180,19 +180,19 @@
    "symbol": "^STOXX50E",
    "name": "Euro Stoxx 50",
    "market": "Index",
-   "ytd": 5.1,
-   "m1": -0.64,
-   "y1": 7.49,
-   "asOf": "2026-11-30"
+   "ytd": 5.46,
+   "m1": -0.31,
+   "y1": 7.85,
+   "asOf": "2026-12-01"
   },
   {
    "symbol": "^GDAXI",
    "name": "DAX",
    "market": "Index",
-   "ytd": 3.61,
-   "m1": -1.72,
-   "y1": 7.56,
-   "asOf": "2026-11-30"
+   "ytd": 4.21,
+   "m1": -1.14,
+   "y1": 8.2,
+   "asOf": "2026-12-01"
   }
  ],
  "yields": [

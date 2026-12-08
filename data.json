@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T05:42:18Z",
+ "updated": "2026-12-08T07:13:47Z",
  "stocks": [
   {
    "symbol": "SOI.PA",
@@ -197,30 +197,6 @@
  ],
  "yields": [
   {
-   "name": "Euro area government bonds, 2-year (AAA issuers)",
-   "value": 3.013650838,
-   "asOf": "2026-12-04",
-   "source": "European Central Bank"
-  },
-  {
-   "name": "Euro area government bonds, 5-year (AAA issuers)",
-   "value": 3.0257507678,
-   "asOf": "2026-12-04",
-   "source": "European Central Bank"
-  },
-  {
-   "name": "Euro area government bonds, 10-year (AAA issuers)",
-   "value": 3.2650067122,
-   "asOf": "2026-12-04",
-   "source": "European Central Bank"
-  },
-  {
-   "name": "Euro area government bonds, 30-year (AAA issuers)",
-   "value": 3.578929099,
-   "asOf": "2026-12-04",
-   "source": "European Central Bank"
-  },
-  {
    "name": "US 10-year Treasury",
    "value": 5.004,
    "asOf": "2026-12-07",
@@ -232,6 +208,10 @@
   "funds": 11
  },
  "errors": [
-  "Bundesbank: HTTP Error 404: Not Found"
+  "Bundesbank: HTTP Error 404: Not Found",
+  "ECB 2Y: HTTP Error 503: Service Temporarily Unavailable",
+  "ECB 5Y: HTTP Error 503: Service Temporarily Unavailable",
+  "ECB 10Y: HTTP Error 503: Service Temporarily Unavailable",
+  "ECB 30Y: HTTP Error 503: Service Temporarily Unavailable"
  ]
 }

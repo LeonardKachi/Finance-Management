@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T02:39:33Z",
+ "updated": "2026-12-09T06:00:41Z",
  "stocks": [
   {
    "symbol": "SOI.PA",
@@ -197,14 +197,8 @@
  ],
  "yields": [
   {
-   "name": "Euro area government bonds, 2-year (AAA issuers)",
-   "value": 3.0037438671,
-   "asOf": "2026-12-07",
-   "source": "European Central Bank"
-  },
-  {
-   "name": "Euro area government bonds, 5-year (AAA issuers)",
-   "value": 3.0179434592,
+   "name": "Euro area government bonds, 10-year (AAA issuers)",
+   "value": 3.2558559336,
    "asOf": "2026-12-07",
    "source": "European Central Bank"
   },
@@ -216,13 +210,13 @@
   }
  ],
  "universe": {
-  "stocks": 63,
+  "stocks": 64,
   "funds": 11
  },
  "errors": [
-  "HOT.DE",
   "Bundesbank: HTTP Error 404: Not Found",
-  "ECB 10Y: HTTP Error 503: Service Temporarily Unavailable",
+  "ECB 2Y: The read operation timed out",
+  "ECB 5Y: HTTP Error 503: Service Temporarily Unavailable",
   "ECB 30Y: HTTP Error 503: Service Temporarily Unavailable"
  ]
 }

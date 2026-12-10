@@ -1,23 +1,23 @@
 {
- "updated": "2026-12-10T06:54:23Z",
+ "updated": "2026-12-10T09:53:21Z",
  "stocks": [
   {
    "symbol": "SOI.PA",
    "name": "Soitec",
    "market": "France",
-   "ytd": 348.04,
-   "m1": 7.33,
-   "y1": 305.86,
-   "asOf": "2026-12-08"
+   "ytd": 359.9,
+   "m1": 10.18,
+   "y1": 316.6,
+   "asOf": "2026-12-10"
   },
   {
    "symbol": "ATS.VI",
    "name": "AT&S",
    "market": "Austria",
-   "ytd": 217.39,
-   "m1": -9.4,
-   "y1": 233.44,
-   "asOf": "2026-12-08"
+   "ytd": 226.09,
+   "m1": -6.91,
+   "y1": 242.58,
+   "asOf": "2026-12-10"
   },
   {
    "symbol": "MU",
@@ -32,10 +32,10 @@
    "symbol": "SPM.MI",
    "name": "Saipem",
    "market": "Italy",
-   "ytd": 118.28,
-   "m1": 19.08,
-   "y1": 121.11,
-   "asOf": "2026-12-08"
+   "ytd": 122.48,
+   "m1": 21.36,
+   "y1": 125.36,
+   "asOf": "2026-12-10"
   },
   {
    "symbol": "AMD",
@@ -53,43 +53,43 @@
    "ytd": 62.8,
    "m1": -11.53,
    "y1": 59.57,
-   "asOf": "2026-12-08"
+   "asOf": "2026-12-10"
   },
   {
    "symbol": "TPRO.MI",
    "name": "Technoprobe",
    "market": "Italy",
-   "ytd": 51.23,
-   "m1": -16.14,
-   "y1": 36.57,
-   "asOf": "2026-12-08"
+   "ytd": 51.56,
+   "m1": -15.95,
+   "y1": 36.86,
+   "asOf": "2026-12-10"
   },
   {
    "symbol": "MT.AS",
    "name": "ArcelorMittal",
    "market": "Netherlands",
-   "ytd": 47.4,
-   "m1": -2.28,
-   "y1": 51.47,
-   "asOf": "2026-12-08"
+   "ytd": 48.95,
+   "m1": -1.25,
+   "y1": 53.06,
+   "asOf": "2026-12-10"
   },
   {
    "symbol": "BAYN.DE",
    "name": "Bayer",
    "market": "Germany",
-   "ytd": 47.14,
-   "m1": -4.87,
-   "y1": 48.72,
-   "asOf": "2026-12-08"
+   "ytd": 48.33,
+   "m1": -4.1,
+   "y1": 49.93,
+   "asOf": "2026-12-10"
   },
   {
    "symbol": "DB1.DE",
    "name": "Deutsche Boerse",
    "market": "Germany",
-   "ytd": 44.72,
-   "m1": -0.81,
-   "y1": 47.49,
-   "asOf": "2026-12-08"
+   "ytd": 45.59,
+   "m1": -0.22,
+   "y1": 48.37,
+   "asOf": "2026-12-10"
   }
  ],
  "funds": [
@@ -142,10 +142,10 @@
    "symbol": "EUNH.DE",
    "name": "iShares Core Euro Government Bond UCITS ETF",
    "market": "Germany",
-   "ytd": -0.4,
-   "m1": 1.5,
-   "y1": 0.04,
-   "asOf": "2026-12-08"
+   "ytd": -0.38,
+   "m1": 1.52,
+   "y1": 0.06,
+   "asOf": "2026-12-10"
   },
   {
    "symbol": "TIP",
@@ -171,19 +171,10 @@
    "symbol": "^STOXX50E",
    "name": "Euro Stoxx 50",
    "market": "Index",
-   "ytd": 7.14,
-   "m1": -1.86,
-   "y1": 8.8,
-   "asOf": "2026-12-09"
-  },
-  {
-   "symbol": "^GDAXI",
-   "name": "DAX",
-   "market": "Index",
-   "ytd": 6.06,
-   "m1": -1.41,
-   "y1": 7.65,
-   "asOf": "2026-12-09"
+   "ytd": 6.61,
+   "m1": -2.35,
+   "y1": 8.25,
+   "asOf": "2026-12-10"
   },
   {
    "symbol": "^GSPC",
@@ -193,6 +184,15 @@
    "m1": -3.5,
    "y1": 5.39,
    "asOf": "2026-12-09"
+  },
+  {
+   "symbol": "^GDAXI",
+   "name": "DAX",
+   "market": "Index",
+   "ytd": 5.6,
+   "m1": -1.85,
+   "y1": 7.17,
+   "asOf": "2026-12-10"
   }
  ],
  "yields": [

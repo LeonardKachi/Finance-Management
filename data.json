@@ -1,22 +1,22 @@
 {
- "updated": "2026-12-11T08:33:26Z",
+ "updated": "2026-12-11T11:02:52Z",
  "stocks": [
   {
    "symbol": "SOI.PA",
    "name": "Soitec",
    "market": "France",
-   "ytd": 338.12,
-   "m1": -6.23,
-   "y1": 290.92,
+   "ytd": 351.92,
+   "m1": -3.28,
+   "y1": 303.23,
    "asOf": "2026-12-11"
   },
   {
    "symbol": "ATS.VI",
    "name": "AT&S",
    "market": "Austria",
-   "ytd": 212.42,
-   "m1": -20.29,
-   "y1": 229.3,
+   "ytd": 215.53,
+   "m1": -19.49,
+   "y1": 232.57,
    "asOf": "2026-12-11"
   },
   {
@@ -32,9 +32,9 @@
    "symbol": "SPM.MI",
    "name": "Saipem",
    "market": "Italy",
-   "ytd": 114.09,
-   "m1": 15.6,
-   "y1": 120.45,
+   "ytd": 112.33,
+   "m1": 14.65,
+   "y1": 118.64,
    "asOf": "2026-12-11"
   },
   {
@@ -50,45 +50,45 @@
    "symbol": "AIXA.DE",
    "name": "Aixtron",
    "market": "Germany",
-   "ytd": 59.44,
-   "m1": -19.77,
-   "y1": 55.66,
+   "ytd": 62.28,
+   "m1": -18.34,
+   "y1": 58.43,
    "asOf": "2026-12-11"
   },
   {
    "symbol": "TPRO.MI",
    "name": "Technoprobe",
    "market": "Italy",
-   "ytd": 44.26,
-   "m1": -25.74,
-   "y1": 31.44,
+   "ytd": 47.21,
+   "m1": -24.22,
+   "y1": 34.13,
    "asOf": "2026-12-11"
   },
   {
    "symbol": "BAYN.DE",
    "name": "Bayer",
    "market": "Germany",
-   "ytd": 42.86,
-   "m1": -7.12,
-   "y1": 45.53,
-   "asOf": "2026-12-11"
-  },
-  {
-   "symbol": "DB1.DE",
-   "name": "Deutsche Boerse",
-   "market": "Germany",
-   "ytd": 40.54,
-   "m1": -5.65,
-   "y1": 46.16,
+   "ytd": 44.27,
+   "m1": -6.2,
+   "y1": 46.97,
    "asOf": "2026-12-11"
   },
   {
    "symbol": "MT.AS",
    "name": "ArcelorMittal",
    "market": "Netherlands",
-   "ytd": 40.18,
-   "m1": -8.66,
-   "y1": 42.59,
+   "ytd": 41.11,
+   "m1": -8.06,
+   "y1": 43.53,
+   "asOf": "2026-12-11"
+  },
+  {
+   "symbol": "DB1.DE",
+   "name": "Deutsche Boerse",
+   "market": "Germany",
+   "ytd": 39.81,
+   "m1": -6.14,
+   "y1": 45.4,
    "asOf": "2026-12-11"
   }
  ],
@@ -171,9 +171,9 @@
    "symbol": "^STOXX50E",
    "name": "Euro Stoxx 50",
    "market": "Index",
-   "ytd": 3.38,
-   "m1": -6.28,
-   "y1": 4.14,
+   "ytd": 3.72,
+   "m1": -5.97,
+   "y1": 4.48,
    "asOf": "2026-12-11"
   },
   {
@@ -189,35 +189,35 @@
    "symbol": "^GDAXI",
    "name": "DAX",
    "market": "Index",
-   "ytd": 2.24,
-   "m1": -6.09,
-   "y1": 3.06,
+   "ytd": 2.61,
+   "m1": -5.75,
+   "y1": 3.44,
    "asOf": "2026-12-11"
   }
  ],
  "yields": [
   {
    "name": "Euro area government bonds, 2-year (AAA issuers)",
-   "value": 2.9763739893,
-   "asOf": "2026-12-09",
+   "value": 2.9745528965,
+   "asOf": "2026-12-10",
    "source": "European Central Bank"
   },
   {
    "name": "Euro area government bonds, 5-year (AAA issuers)",
-   "value": 2.9826935741,
-   "asOf": "2026-12-09",
+   "value": 2.9664641565,
+   "asOf": "2026-12-10",
    "source": "European Central Bank"
   },
   {
    "name": "Euro area government bonds, 10-year (AAA issuers)",
-   "value": 3.2302020903,
-   "asOf": "2026-12-09",
+   "value": 3.2006675018,
+   "asOf": "2026-12-10",
    "source": "European Central Bank"
   },
   {
    "name": "Euro area government bonds, 30-year (AAA issuers)",
-   "value": 3.5874555417,
-   "asOf": "2026-12-09",
+   "value": 3.5687197106,
+   "asOf": "2026-12-10",
    "source": "European Central Bank"
   },
   {
@@ -228,11 +228,10 @@
   }
  ],
  "universe": {
-  "stocks": 63,
+  "stocks": 64,
   "funds": 11
  },
  "errors": [
-  "DTE.DE",
   "Bundesbank: HTTP Error 404: Not Found"
  ]
 }

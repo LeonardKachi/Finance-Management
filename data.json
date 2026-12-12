@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T08:47:31Z",
+ "updated": "2026-12-12T11:21:37Z",
  "stocks": [
   {
    "symbol": "SOI.PA",
@@ -130,6 +130,15 @@
    "asOf": "2026-12-11"
   },
   {
+   "symbol": "EUNH.DE",
+   "name": "iShares Core Euro Government Bond UCITS ETF",
+   "market": "Germany",
+   "ytd": -0.2,
+   "m1": 1.79,
+   "y1": 0.29,
+   "asOf": "2026-12-11"
+  },
+  {
    "symbol": "HYG",
    "name": "iShares High Yield Corporate Bond ETF",
    "market": "US",
@@ -137,15 +146,6 @@
    "m1": -0.6,
    "y1": 0.26,
    "asOf": "2026-12-11"
-  },
-  {
-   "symbol": "EUNH.DE",
-   "name": "iShares Core Euro Government Bond UCITS ETF",
-   "market": "Germany",
-   "ytd": -0.34,
-   "m1": 1.65,
-   "y1": 0.16,
-   "asOf": "2026-12-10"
   },
   {
    "symbol": "TIP",

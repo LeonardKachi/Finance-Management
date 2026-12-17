@@ -1,237 +1,238 @@
 {
- "updated": "2026-12-17T01:52:47Z",
+ "updated": "2026-12-17T21:15:54Z",
  "stocks": [
   {
    "symbol": "SOI.PA",
    "name": "Soitec",
    "market": "France",
-   "ytd": 337.69,
-   "m1": 5.8,
-   "y1": 323.98,
-   "asOf": "2026-12-15"
+   "ytd": 396.98,
+   "m1": 20.13,
+   "y1": 381.41,
+   "asOf": "2026-12-17"
   },
   {
    "symbol": "ATS.VI",
    "name": "AT&S",
    "market": "Austria",
-   "ytd": 213.66,
-   "m1": -10.93,
-   "y1": 241.79,
-   "asOf": "2026-12-15"
+   "ytd": 249.69,
+   "m1": -0.71,
+   "y1": 281.05,
+   "asOf": "2026-12-17"
   },
   {
    "symbol": "MU",
    "name": "Micron",
    "market": "US",
-   "ytd": 160.61,
-   "m1": 4.33,
-   "y1": 229.95,
-   "asOf": "2026-12-15"
-  },
-  {
-   "symbol": "SPM.MI",
-   "name": "Saipem",
-   "market": "Italy",
-   "ytd": 111.35,
-   "m1": 19.25,
-   "y1": 120.63,
-   "asOf": "2026-12-15"
+   "ytd": 201.47,
+   "m1": 20.69,
+   "y1": 281.69,
+   "asOf": "2026-12-17"
   },
   {
    "symbol": "AMD",
    "name": "AMD",
    "market": "US",
-   "ytd": 94.15,
-   "m1": -17.41,
-   "y1": 109.88,
-   "asOf": "2026-12-15"
+   "ytd": 136.82,
+   "m1": 0.75,
+   "y1": 156.01,
+   "asOf": "2026-12-17"
   },
   {
-   "symbol": "AIXA.DE",
-   "name": "Aixtron",
-   "market": "Germany",
-   "ytd": 65.81,
-   "m1": -8.65,
-   "y1": 74.22,
-   "asOf": "2026-12-15"
-  },
-  {
-   "symbol": "BAYN.DE",
-   "name": "Bayer",
-   "market": "Germany",
-   "ytd": 53.04,
-   "m1": 0.61,
-   "y1": 61.35,
-   "asOf": "2026-12-15"
+   "symbol": "SPM.MI",
+   "name": "Saipem",
+   "market": "Italy",
+   "ytd": 116.57,
+   "m1": 22.19,
+   "y1": 126.08,
+   "asOf": "2026-12-17"
   },
   {
    "symbol": "TPRO.MI",
    "name": "Technoprobe",
    "market": "Italy",
-   "ytd": 50.16,
-   "m1": -9.04,
-   "y1": 47.86,
-   "asOf": "2026-12-15"
+   "ytd": 65.74,
+   "m1": 0.4,
+   "y1": 63.2,
+   "asOf": "2026-12-17"
+  },
+  {
+   "symbol": "BAYN.DE",
+   "name": "Bayer",
+   "market": "Germany",
+   "ytd": 46.76,
+   "m1": -3.53,
+   "y1": 54.72,
+   "asOf": "2026-12-17"
+  },
+  {
+   "symbol": "ASML.AS",
+   "name": "ASML",
+   "market": "Netherlands",
+   "ytd": 41.84,
+   "m1": 5.03,
+   "y1": 49.53,
+   "asOf": "2026-12-17"
   },
   {
    "symbol": "DB1.DE",
    "name": "Deutsche Boerse",
    "market": "Germany",
-   "ytd": 41.95,
-   "m1": -3.73,
-   "y1": 46.26,
-   "asOf": "2026-12-15"
+   "ytd": 39.27,
+   "m1": -5.55,
+   "y1": 43.5,
+   "asOf": "2026-12-17"
   },
   {
    "symbol": "MT.AS",
    "name": "ArcelorMittal",
    "market": "Netherlands",
-   "ytd": 37.44,
-   "m1": -3.34,
-   "y1": 40.61,
-   "asOf": "2026-12-15"
+   "ytd": 37.18,
+   "m1": -3.52,
+   "y1": 40.34,
+   "asOf": "2026-12-17"
   }
  ],
  "funds": [
   {
-   "symbol": "BNDX",
-   "name": "Vanguard Total International Bond ETF",
-   "market": "US",
-   "ytd": 2.23,
-   "m1": 1.96,
-   "y1": 2.2,
-   "asOf": "2026-12-15"
-  },
-  {
    "symbol": "SHY",
    "name": "iShares 1-3 Year Treasury Bond ETF",
    "market": "US",
-   "ytd": 1.68,
-   "m1": 0.53,
-   "y1": 1.81,
-   "asOf": "2026-12-15"
-  },
-  {
-   "symbol": "BND",
-   "name": "Vanguard Total Bond Market ETF",
-   "market": "US",
-   "ytd": 0.29,
-   "m1": 1.55,
-   "y1": 0.39,
-   "asOf": "2026-12-15"
-  },
-  {
-   "symbol": "AGG",
-   "name": "iShares Core US Aggregate Bond ETF",
-   "market": "US",
-   "ytd": 0.27,
-   "m1": 1.63,
-   "y1": 0.41,
-   "asOf": "2026-12-15"
-  },
-  {
-   "symbol": "EUNH.DE",
-   "name": "iShares Core Euro Government Bond UCITS ETF",
-   "market": "Germany",
-   "ytd": -0.08,
-   "m1": 2.18,
-   "y1": 0.36,
-   "asOf": "2026-12-15"
-  },
-  {
-   "symbol": "TIP",
-   "name": "iShares TIPS Bond ETF",
-   "market": "US",
-   "ytd": -0.28,
-   "m1": 0.94,
-   "y1": -0.31,
-   "asOf": "2026-12-15"
+   "ytd": 1.51,
+   "m1": 0.36,
+   "y1": 1.64,
+   "asOf": "2026-12-17"
   },
   {
    "symbol": "HYG",
    "name": "iShares High Yield Corporate Bond ETF",
    "market": "US",
-   "ytd": -0.35,
-   "m1": -0.22,
-   "y1": 0.21,
-   "asOf": "2026-12-15"
+   "ytd": -0.1,
+   "m1": 0.03,
+   "y1": 0.46,
+   "asOf": "2026-12-17"
+  },
+  {
+   "symbol": "BNDX",
+   "name": "Vanguard Total International Bond ETF",
+   "market": "US",
+   "ytd": -0.13,
+   "m1": -0.39,
+   "y1": -0.15,
+   "asOf": "2026-12-17"
+  },
+  {
+   "symbol": "AGG",
+   "name": "iShares Core US Aggregate Bond ETF",
+   "market": "US",
+   "ytd": -0.42,
+   "m1": 0.94,
+   "y1": -0.28,
+   "asOf": "2026-12-17"
+  },
+  {
+   "symbol": "EUNH.DE",
+   "name": "iShares Core Euro Government Bond UCITS ETF",
+   "market": "Germany",
+   "ytd": -0.63,
+   "m1": 1.62,
+   "y1": -0.2,
+   "asOf": "2026-12-17"
+  },
+  {
+   "symbol": "TIP",
+   "name": "iShares TIPS Bond ETF",
+   "market": "US",
+   "ytd": -0.77,
+   "m1": 0.44,
+   "y1": -0.81,
+   "asOf": "2026-12-17"
+  },
+  {
+   "symbol": "BND",
+   "name": "Vanguard Total Bond Market ETF",
+   "market": "US",
+   "ytd": -0.78,
+   "m1": 0.47,
+   "y1": -0.68,
+   "asOf": "2026-12-17"
   },
   {
    "symbol": "IEF",
    "name": "iShares 7-10 Year Treasury Bond ETF",
    "market": "US",
-   "ytd": -0.57,
-   "m1": 2.29,
-   "y1": -0.62,
-   "asOf": "2026-12-15"
+   "ytd": -1.65,
+   "m1": 1.18,
+   "y1": -1.7,
+   "asOf": "2026-12-17"
   }
  ],
  "indices": [
   {
+   "symbol": "^GSPC",
+   "name": "S&P 500",
+   "market": "Index",
+   "ytd": 5.13,
+   "m1": -1.96,
+   "y1": 7.07,
+   "asOf": "2026-12-17"
+  },
+  {
    "symbol": "^STOXX50E",
    "name": "Euro Stoxx 50",
    "market": "Index",
-   "ytd": 3.66,
-   "m1": -3.28,
-   "y1": 5.75,
-   "asOf": "2026-12-15"
+   "ytd": 4.4,
+   "m1": -2.59,
+   "y1": 6.51,
+   "asOf": "2026-12-17"
   },
   {
    "symbol": "^GDAXI",
    "name": "DAX",
    "market": "Index",
-   "ytd": 2.66,
-   "m1": -3.47,
-   "y1": 4.93,
-   "asOf": "2026-12-15"
-  },
-  {
-   "symbol": "^GSPC",
-   "name": "S&P 500",
-   "market": "Index",
-   "ytd": 1.88,
-   "m1": -4.99,
-   "y1": 3.76,
-   "asOf": "2026-12-16"
+   "ytd": 2.8,
+   "m1": -3.34,
+   "y1": 5.07,
+   "asOf": "2026-12-17"
   }
  ],
  "yields": [
   {
    "name": "Euro area government bonds, 2-year (AAA issuers)",
-   "value": 2.9213974054,
-   "asOf": "2026-12-15",
+   "value": 2.8671340957,
+   "asOf": "2026-12-16",
    "source": "European Central Bank"
   },
   {
    "name": "Euro area government bonds, 5-year (AAA issuers)",
-   "value": 2.906384938,
-   "asOf": "2026-12-15",
+   "value": 2.8671268996,
+   "asOf": "2026-12-16",
    "source": "European Central Bank"
   },
   {
    "name": "Euro area government bonds, 10-year (AAA issuers)",
-   "value": 3.1588528374,
-   "asOf": "2026-12-15",
+   "value": 3.1523735295,
+   "asOf": "2026-12-16",
    "source": "European Central Bank"
   },
   {
    "name": "Euro area government bonds, 30-year (AAA issuers)",
-   "value": 3.5662450325,
-   "asOf": "2026-12-15",
+   "value": 3.5584486434,
+   "asOf": "2026-12-16",
    "source": "European Central Bank"
   },
   {
    "name": "US 10-year Treasury",
-   "value": 4.895,
-   "asOf": "2026-12-16",
+   "value": 4.971,
+   "asOf": "2026-12-17",
    "source": "Yahoo Finance"
   }
  ],
  "universe": {
-  "stocks": 64,
+  "stocks": 63,
   "funds": 11
  },
  "errors": [
+  "AIXA.DE",
   "Bundesbank: HTTP Error 404: Not Found"
  ]
 }

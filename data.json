@@ -1,196 +1,196 @@
 {
- "updated": "2026-12-31T22:41:22Z",
+ "updated": "2027-01-01T01:59:40Z",
  "stocks": [
   {
-   "symbol": "SOI.PA",
-   "name": "Soitec",
-   "market": "France",
-   "ytd": 374.99,
-   "m1": 4.71,
-   "y1": 374.99,
-   "asOf": "2026-12-31"
-  },
-  {
-   "symbol": "ATS.VI",
-   "name": "AT&S",
-   "market": "Austria",
-   "ytd": 221.74,
-   "m1": -6.16,
-   "y1": 221.74,
-   "asOf": "2026-12-30"
-  },
-  {
-   "symbol": "MU",
-   "name": "Micron",
-   "market": "US",
-   "ytd": 138.49,
-   "m1": -7.03,
-   "y1": 138.49,
-   "asOf": "2026-12-31"
-  },
-  {
-   "symbol": "SPM.MI",
-   "name": "Saipem",
-   "market": "Italy",
-   "ytd": 138.23,
-   "m1": 10.04,
-   "y1": 138.23,
-   "asOf": "2026-12-30"
-  },
-  {
-   "symbol": "AMD",
-   "name": "AMD",
-   "market": "US",
-   "ytd": 117.77,
-   "m1": 0.58,
-   "y1": 117.77,
-   "asOf": "2026-12-31"
-  },
-  {
-   "symbol": "AIXA.DE",
-   "name": "Aixtron",
+   "symbol": "ADS.DE",
+   "name": "Adidas",
    "market": "Germany",
-   "ytd": 78.91,
-   "m1": 7.86,
-   "y1": 78.91,
+   "ytd": 0.0,
+   "m1": -3.72,
+   "y1": -0.26,
    "asOf": "2026-12-30"
   },
   {
-   "symbol": "TPRO.MI",
-   "name": "Technoprobe",
-   "market": "Italy",
-   "ytd": 63.28,
-   "m1": 2.42,
-   "y1": 63.28,
+   "symbol": "AIR.DE",
+   "name": "Airbus",
+   "market": "Germany",
+   "ytd": 0.0,
+   "m1": 2.64,
+   "y1": 6.93,
+   "asOf": "2026-12-30"
+  },
+  {
+   "symbol": "ALV.DE",
+   "name": "Allianz",
+   "market": "Germany",
+   "ytd": 0.0,
+   "m1": 3.49,
+   "y1": 30.29,
+   "asOf": "2026-12-30"
+  },
+  {
+   "symbol": "BAS.DE",
+   "name": "BASF",
+   "market": "Germany",
+   "ytd": 0.0,
+   "m1": -1.09,
+   "y1": 19.33,
    "asOf": "2026-12-30"
   },
   {
    "symbol": "BAYN.DE",
    "name": "Bayer",
    "market": "Germany",
-   "ytd": 51.04,
-   "m1": 2.61,
+   "ytd": 0.0,
+   "m1": 2.13,
    "y1": 51.04,
    "asOf": "2026-12-30"
   },
   {
-   "symbol": "MT.AS",
-   "name": "ArcelorMittal",
-   "market": "Netherlands",
-   "ytd": 48.6,
-   "m1": 2.24,
-   "y1": 48.6,
-   "asOf": "2026-12-31"
+   "symbol": "BMW.DE",
+   "name": "BMW",
+   "market": "Germany",
+   "ytd": 0.0,
+   "m1": 8.55,
+   "y1": -28.75,
+   "asOf": "2026-12-30"
+  },
+  {
+   "symbol": "CBK.DE",
+   "name": "Commerzbank",
+   "market": "Germany",
+   "ytd": 0.0,
+   "m1": 5.9,
+   "y1": -1.57,
+   "asOf": "2026-12-30"
+  },
+  {
+   "symbol": "CON.DE",
+   "name": "Continental",
+   "market": "Germany",
+   "ytd": 0.0,
+   "m1": 10.26,
+   "y1": 21.2,
+   "asOf": "2026-12-30"
+  },
+  {
+   "symbol": "DBK.DE",
+   "name": "Deutsche Bank",
+   "market": "Germany",
+   "ytd": 0.0,
+   "m1": -0.56,
+   "y1": -2.17,
+   "asOf": "2026-12-30"
   },
   {
    "symbol": "DB1.DE",
    "name": "Deutsche Boerse",
    "market": "Germany",
-   "ytd": 48.41,
-   "m1": 2.03,
+   "ytd": 0.0,
+   "m1": 1.43,
    "y1": 48.41,
    "asOf": "2026-12-30"
   }
  ],
  "funds": [
   {
-   "symbol": "SHY",
-   "name": "iShares 1-3 Year Treasury Bond ETF",
-   "market": "US",
-   "ytd": 1.29,
-   "m1": 0.07,
-   "y1": 1.29,
-   "asOf": "2026-12-31"
-  },
-  {
-   "symbol": "HYG",
-   "name": "iShares High Yield Corporate Bond ETF",
-   "market": "US",
-   "ytd": -0.44,
-   "m1": -0.32,
-   "y1": -0.44,
-   "asOf": "2026-12-31"
-  },
-  {
-   "symbol": "BNDX",
-   "name": "Vanguard Total International Bond ETF",
-   "market": "US",
-   "ytd": -0.98,
-   "m1": -1.67,
-   "y1": -0.98,
-   "asOf": "2026-12-31"
-  },
-  {
-   "symbol": "EUNH.DE",
-   "name": "iShares Core Euro Government Bond UCITS ETF",
-   "market": "Germany",
-   "ytd": -1.43,
-   "m1": 0.16,
-   "y1": -1.43,
-   "asOf": "2026-12-30"
-  },
-  {
    "symbol": "AGG",
    "name": "iShares Core US Aggregate Bond ETF",
    "market": "US",
-   "ytd": -1.47,
-   "m1": -0.45,
-   "y1": -1.47,
-   "asOf": "2026-12-31"
+   "ytd": 0.0,
+   "m1": 0.38,
+   "y1": -0.67,
+   "asOf": "2026-12-30"
   },
   {
    "symbol": "BND",
    "name": "Vanguard Total Bond Market ETF",
    "market": "US",
-   "ytd": -1.75,
-   "m1": -0.81,
-   "y1": -1.75,
-   "asOf": "2026-12-31"
+   "ytd": 0.0,
+   "m1": 0.01,
+   "y1": -0.98,
+   "asOf": "2026-12-30"
   },
   {
-   "symbol": "TIP",
-   "name": "iShares TIPS Bond ETF",
+   "symbol": "BNDX",
+   "name": "Vanguard Total International Bond ETF",
    "market": "US",
-   "ytd": -1.81,
-   "m1": -0.82,
-   "y1": -1.81,
-   "asOf": "2026-12-31"
+   "ytd": 0.0,
+   "m1": -1.22,
+   "y1": -0.43,
+   "asOf": "2026-12-30"
   },
   {
-   "symbol": "EMB",
-   "name": "iShares JPM USD Emerging Markets Bond ETF",
+   "symbol": "TLT",
+   "name": "iShares 20+ Year Treasury Bond ETF",
    "market": "US",
-   "ytd": -2.85,
-   "m1": -0.91,
-   "y1": -2.85,
-   "asOf": "2026-12-31"
+   "ytd": 0.0,
+   "m1": -0.39,
+   "y1": -4.84,
+   "asOf": "2026-12-30"
+  },
+  {
+   "symbol": "IEF",
+   "name": "iShares 7-10 Year Treasury Bond ETF",
+   "market": "US",
+   "ytd": 0.0,
+   "m1": 0.51,
+   "y1": -1.97,
+   "asOf": "2026-12-30"
+  },
+  {
+   "symbol": "SHY",
+   "name": "iShares 1-3 Year Treasury Bond ETF",
+   "market": "US",
+   "ytd": 0.0,
+   "m1": 0.38,
+   "y1": 1.58,
+   "asOf": "2026-12-30"
+  },
+  {
+   "symbol": "LQD",
+   "name": "iShares Investment Grade Corporate Bond ETF",
+   "market": "US",
+   "ytd": 0.0,
+   "m1": 0.21,
+   "y1": -2.26,
+   "asOf": "2026-12-30"
+  },
+  {
+   "symbol": "HYG",
+   "name": "iShares High Yield Corporate Bond ETF",
+   "market": "US",
+   "ytd": 0.0,
+   "m1": 0.23,
+   "y1": 0.22,
+   "asOf": "2026-12-30"
   }
  ],
  "indices": [
   {
-   "symbol": "^STOXX50E",
-   "name": "Euro Stoxx 50",
-   "market": "Index",
-   "ytd": 8.71,
-   "m1": 2.66,
-   "y1": 8.71,
-   "asOf": "2026-12-31"
-  },
-  {
    "symbol": "^GDAXI",
    "name": "DAX",
    "market": "Index",
-   "ytd": 8.55,
-   "m1": 4.02,
+   "ytd": 0.0,
+   "m1": 3.04,
    "y1": 8.55,
    "asOf": "2026-12-30"
+  },
+  {
+   "symbol": "^STOXX50E",
+   "name": "Euro Stoxx 50",
+   "market": "Index",
+   "ytd": 0.0,
+   "m1": 1.45,
+   "y1": 8.71,
+   "asOf": "2026-12-31"
   },
   {
    "symbol": "^GSPC",
    "name": "S&P 500",
    "market": "Index",
-   "ytd": 6.14,
-   "m1": -1.87,
+   "ytd": 0.0,
+   "m1": -1.83,
    "y1": 6.14,
    "asOf": "2026-12-31"
   }
@@ -228,10 +228,11 @@
   }
  ],
  "universe": {
-  "stocks": 64,
+  "stocks": 63,
   "funds": 11
  },
  "errors": [
+  "MC.PA",
   "Bundesbank: HTTP Error 404: Not Found"
  ]
 }
